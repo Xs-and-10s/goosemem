@@ -1,0 +1,16 @@
+.cache/
+.toolchains/
+.DS_Store
+
+# Goose executables produced by `make build`, `make audit`, or `make bench`.
+tests/arena_bench
+tests/arena_contract
+tests/fixed_bench
+tests/fixed_contract
+tests/layout_bench
+tests/layout_contract
+tests/layout_fixed_audit
+tests/pool_bench
+tests/pool_contract
+tests/scratch_bench
+tests/scratch_contract

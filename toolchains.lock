@@ -1,0 +1,23 @@
+# Pinned toolchains used for the initial extraction.
+
+[goose]
+version = "v2026.4"
+platform = "macos-x64"
+url = "https://github.com/aardappel/goose/releases/download/v2026.4/goose-v2026.4-macos-x64.tar.gz"
+sha256 = "471beefd5787ff96b68c1a059ac4de0973a86a540efda9f2b084b540b5d73db0"
+
+[[goose.ci]]
+platform = "linux-x64"
+url = "https://github.com/aardappel/goose/releases/download/v2026.4/goose-v2026.4-linux-x64.tar.gz"
+sha256 = "559ad7572df89fcd1273512d8679528bcdf876c252ec1f31608d3808b24125b3"
+
+[bend]
+version = "2.0.40"
+platform = "darwin-x64"
+url = "https://github.com/bendlang/bend/releases/download/v2.0.40/bend-2.0.40-darwin-x64.tar.gz"
+sha256 = "9229c8bdd0a93f63fa45cc5af5e9e56389ebb620d655920915daf966c6ca561c"
+
+[[bend.ci]]
+platform = "linux-x64"
+url = "https://github.com/bendlang/bend/releases/download/v2.0.40/bend-2.0.40-linux-x64.tar.gz"
+sha256 = "c9ff8d67bd903fb6ad9a26b43d8a62c01021de82a44d55ce4a3dcd4732113d6b"
